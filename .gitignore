@@ -1,0 +1,6 @@
+@"
+__pycache__/
+*.py[cod]
+*.db
+.env
+"@ | Out-File -Encoding utf8 .gitignore
