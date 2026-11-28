@@ -1,0 +1,7 @@
+services:
+  visionvoice:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_PORT=3000
